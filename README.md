@@ -1,2 +1,2 @@
-# aoc25
-Advent of Code 2025 Solutions
+# Advent of Code 2025 Solutions
+- [x] Day 01
